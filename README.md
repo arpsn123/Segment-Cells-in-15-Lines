@@ -15,7 +15,7 @@ The goal of this project is simple:
 
 ---
 
-# Project Overview
+## Project Overview
 
 This repository demonstrates a **minimal yet practical workflow for automated cell segmentation** using Cellpose.
 
@@ -36,7 +36,7 @@ Only Python and open-source libraries.
 
 ---
 
-# The Core Idea
+## The Core Idea
 
 Traditional biological image segmentation workflows often involve:
 
@@ -55,7 +55,7 @@ This repository illustrates how these modern tools can dramatically simplify ima
 
 ---
 
-# Minimal Segmentation Pipeline
+## Minimal Segmentation Pipeline
 
 The segmentation workflow implemented here consists of only a few simple steps:
 
@@ -73,7 +73,7 @@ Despite this simplicity, the model can accurately segment cellular structures in
 
 ---
 
-# Example Code (~15 Lines)
+## Example Code (~15 Lines)
 
 ```python
 import numpy as np
@@ -100,7 +100,7 @@ With just a few lines of code, it becomes possible to **automatically segment en
 
 ---
 
-# Repository Structure
+## Repository Structure
 
 ```
 CellPose-3D-Organoid-Cell-Segmentation/
@@ -117,7 +117,7 @@ The notebook demonstrates the full workflow using example microscopy images.
 
 ---
 
-# Requirements
+## Requirements
 
 The project requires only a few standard Python libraries:
 
@@ -137,7 +137,7 @@ GPU acceleration is optional but recommended for faster segmentation.
 
 ---
 
-# Why This Repository Exists
+## Why This Repository Exists
 
 One of the motivations behind this repository is to demonstrate how **accessible modern deep-learning tools have become**.
 
@@ -155,12 +155,8 @@ This dramatically lowers the barrier for researchers who want to apply modern se
 
 ---
 
----
-The Input Dataset :
 
----
-
-# Acknowledgment
+## Acknowledgment
 
 This implementation follows ideas and code demonstrated in the Sreenivas B's tutorial and shared resources. Their work helped make this project possible.
 
